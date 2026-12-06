@@ -611,6 +611,9 @@
 
 - [TouchBench: Can Vision-Language Models Feel Invisible Physical Properties?](https://arxiv.org/abs/2611.26883), Zeng et al., arxiv 2026 (benchmark data and code not verified)
 
+- [TachinPose-VET: Egocentric 3D Hand Tracking with Vision, Electromagnetic, and Tactile Sensing](https://arxiv.org/abs/2612.04906), Guo et al., arxiv 2026 (code and dataset release not verified)
+
+
 
 ### VLA/WM/LLM/VLM
 - [A Touch, Vision, and Language Dataset for Multimodal Alignment](https://arxiv.org/abs/2402.13232), Fu et al., arxiv 2024
@@ -726,6 +729,12 @@
 
 - [CoTacWAM: Joint Modeling of Vision and Touch for Robotic Manipulation](https://arxiv.org/abs/2611.34117), Jin et al., arxiv 2026 (code and data not verified)
 
+- [Act with Sight, Verify by Touch: Adapting VLAs to Object Insertion via Tactile Memory Retrieval](https://arxiv.org/abs/2612.05625), Tsukakoshi et al., arxiv 2026 (TACMI; code and data not verified)
+
+- [GuidedVTLA: Where Proactive Tactile Guidance Meets Reactive Tactile Refinement](https://arxiv.org/abs/2612.05631), Xu et al., arxiv 2026 ([project](https://shengqi77.github.io/GuidedVTLA-Web/); [code](https://github.com/Shengqi77/GuidedVTLA); training data and simulation checkpoints available)
+
+
+
 
 
 
@@ -783,6 +792,12 @@
 - [TMA: Sim-to-Real Forceful Humanoid Manipulation via Tactile-Driven Motor Adaptation](https://arxiv.org/abs/2611.18976), Chen et al., arxiv 2026 ([project](https://humanoid-tma.github.io/); code and data not verified)
 
 - [Self-Sensing Compliant Anthropomorphic Hand for Speed-Dictated Shared Force Control in Teleoperation](https://arxiv.org/abs/2611.32937), Wang et al., arxiv 2026 ([project](https://huijiang-wang.github.io/selfsensing-hand/); code and data not verified)
+
+- [M-TaSA: Two-Phased Deep Predictive Learning of Multi-Fingertip Tactile Sensory Attenuation for In-Hand Grasp and Manipulation](https://arxiv.org/abs/2612.00827), Ponnivalavan et al., arxiv 2026 (code and data not verified)
+
+- [DexTacHIL-RL: Task-Constrained Human Intervention for Visuo-Tactile Dexterous Reinforcement Learning](https://arxiv.org/abs/2612.05756), Wang et al., arxiv 2026 (code and data not verified)
+
+
 
 
 ### Representation Learning
@@ -860,6 +875,9 @@
 - [TacBridge: Learning Unified Tactile Representations through Cross-Sensor Correspondence](https://arxiv.org/abs/2611.20939), Fu et al., arxiv 2026 (code and data not verified)
 
 - [ViTacLab: Physically Consistent Visuo-Tactile Simulation, Benchmarking, and Representation Learning for Robotic Manipulation](https://arxiv.org/abs/2611.32476), You et al., arxiv 2026 ([project](https://youlj109.github.io/ViTacLab/); [repository](https://github.com/youlj109/ViTacLab); [runtime assets](https://huggingface.co/datasets/Yanlj/ViTacLab-assets); full-paper reproduction and checkpoints incomplete)
+
+- [SeeingTouch: Grounding Touch in Vision for Contact-Rich Manipulation](https://arxiv.org/abs/2612.06044), Zhang et al., arxiv 2026 ([project](https://seeingtouch.github.io/); code and data not verified)
+
 
 
 ### Manipulation/Grasping
